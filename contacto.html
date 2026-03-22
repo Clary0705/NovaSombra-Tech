@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contacto — NovaSombra Tech</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Bebas+Neue&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+<div id="main-site">
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-symbol">◈</span>
+      <span class="logo-text">NovaSombra<span class="accent">Tech</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">El Misterio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="contacto.html" class="active">Contacto</a></li>
+    </ul>
+    <button class="dark-toggle" id="darkToggle" onclick="toggleDark()">🌙 Modo Oscuro</button>
+    <div class="hamburger" onclick="toggleNav()">☰</div>
+  </nav>
+
+  <section class="page-hero">
+    <h1 class="glitch" data-text="CONTACTO">CONTACTO</h1>
+    <p>Estamos de vuelta. Y esta vez, para siempre.</p>
+  </section>
+
+  <section class="contact-section">
+    <div class="contact-grid">
+
+      <!-- FORMULARIO -->
+      <div class="contact-form-box">
+        <h2>Envíanos un <span class="accent">Mensaje</span></h2>
+        <p class="contact-sub">¿Tienes un proyecto en mente? ¿Quieres saber cómo fue el incidente? Habla con nosotros.</p>
+
+        <div class="form-group">
+          <label>Nombre completo</label>
+          <input type="text" id="c-nombre" placeholder="Tu nombre"/>
+        </div>
+        <div class="form-group">
+          <label>Correo electrónico</label>
+          <input type="email" id="c-email" placeholder="tu@email.com"/>
+        </div>
+        <div class="form-group">
+          <label>¿Sobre qué nos escribes?</label>
+          <select id="c-asunto">
+            <option>Quiero contratar un servicio</option>
+            <option>Tengo una pregunta</option>
+            <option>Quiero saber más del incidente</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Mensaje</label>
+          <textarea id="c-mensaje" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+        </div>
+        <button class="btn-primary" onclick="enviarContacto()" style="width:100%">Enviar Mensaje ▶</button>
+        <div id="form-success" class="hidden" style="margin-top:1rem;color:var(--accent);font-family:'Share Tech Mono';text-align:center">
+          ✅ ¡Mensaje recibido! Te contactaremos en menos de 24 horas.
+        </div>
+      </div>
+
+      <!-- INFO + MAPA -->
+      <div class="contact-info-box">
+        <h2>Encuéntranos <span class="accent">aquí</span></h2>
+
+        <div class="info-card">
+          <span>📍</span>
+          <div>
+            <strong>Dirección</strong>
+            <p>Av. Winston Churchill, Torre Empresarial,<br/>Santo Domingo, República Dominicana</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <span>📞</span>
+          <div>
+            <strong>Teléfono</strong>
+            <p>+1 (809) 555-0192</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <span>📧</span>
+          <div>
+            <strong>Email</strong>
+            <p>hola@novasombra.do</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <span>🕐</span>
+          <div>
+            <strong>Horario</strong>
+            <p>Lunes a Viernes, 9:00 AM – 6:00 PM</p>
+          </div>
+        </div>
+
+        <!-- MAPA GOOGLE MAPS EMBED -->
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.4!2d-69.9312!3d18.4861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf89f1de87a561%3A0x706e74ba8339c5e4!2sAv.%20Winston%20Churchill%2C%20Santo%20Domingo!5e0!3m2!1ses!2sdo!4v1700000000000!5m2!1ses!2sdo"
+            width="100%"
+            height="280"
+            style="border:0;border-radius:12px;filter:grayscale(30%) hue-rotate(180deg) invert(5%)"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación NovaSombra Tech">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRUEBAS DEL INCIDENTE -->
+  <section class="incident-section">
+    <h2 class="section-title">Pruebas del <span class="accent">Incidente</span></h2>
+    <p class="section-sub">Documentamos todo para que la transparencia sea nuestra mayor defensa.</p>
+    <div class="incident-grid">
+      <div class="incident-item">
+        <div class="incident-screen">
+          <div class="inc-bar"></div>
+          <div class="inc-content">
+            <p class="inc-code">ERR_NAME_NOT_RESOLVED</p>
+            <p style="font-size:0.75rem;opacity:0.6">novasombra.do — DNS no encontrado</p>
+          </div>
+        </div>
+        <p>Captura del error de DNS el día del ataque</p>
+      </div>
+      <div class="incident-item">
+        <div class="incident-screen">
+          <div class="inc-bar red"></div>
+          <div class="inc-content">
+            <p class="inc-code">⚠ SITIO PELIGROSO</p>
+            <p style="font-size:0.75rem;opacity:0.6">Google Safe Browsing detectó amenaza</p>
+          </div>
+        </div>
+        <p>Alerta de Google que vieron nuestros clientes</p>
+      </div>
+      <div class="incident-item">
+        <div class="incident-screen">
+          <div class="inc-bar orange"></div>
+          <div class="inc-content">
+            <p class="inc-code">14,000 intentos fallidos</p>
+            <p style="font-size:0.75rem;opacity:0.6">Brute force detectado — 04:31 AM</p>
+          </div>
+        </div>
+        <p>Log de acceso del servidor comprometido</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-symbol">◈</span> NovaSombra Tech
+        <p>Santo Domingo, República Dominicana</p>
+      </div>
+      <div class="footer-links">
+        <a href="historia.html">El Misterio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <p class="footer-copy">© 2025 NovaSombra Tech · Renacidos del código</p>
+    </div>
+  </footer>
+</div>
+
+<div id="chatbot-bubble" onclick="toggleChat()">💬</div>
+<div id="chatbot-window" class="hidden">
+  <div class="chat-header">
+    <span>◈ NOVA — Asistente</span>
+    <button onclick="toggleChat()">✕</button>
+  </div>
+  <div id="chat-messages">
+    <div class="chat-msg bot">¡Hola! ¿Necesitas ayuda para contactarnos o tienes una duda?</div>
+  </div>
+  <div class="chat-input-row">
+    <input id="chat-input" type="text" placeholder="Escribe algo..." onkeypress="chatEnter(event)"/>
+    <button onclick="sendChat()">▶</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

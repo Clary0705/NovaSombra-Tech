@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NovaSombra Tech — ERROR 404: Empresa No Encontrada</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Bebas+Neue&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ░░░ PANTALLA DE ERROR INICIAL ░░░ -->
+<div id="error-screen">
+  <div class="error-container">
+    <div class="glitch-box">
+      <div class="scanlines"></div>
+      <p class="error-code">SISTEMA COMPROMETIDO</p>
+      <h1 class="glitch" data-text="ERROR_404">ERROR_404</h1>
+      <p class="error-msg">⚠ ENTIDAD DIGITAL NO ENCONTRADA<br/>NovaSombra Tech ha sido eliminada de la existencia.</p>
+      <div class="blink-text">[ PRESIONA CUALQUIER TECLA PARA INICIAR RECUPERACIÓN ]</div>
+      <button id="recover-btn" onclick="recoverSystem()">▶ INICIAR PROTOCOLO DE RESURRECCIÓN</button>
+    </div>
+  </div>
+</div>
+
+<!-- ░░░ SITIO PRINCIPAL ░░░ -->
+<div id="main-site" class="hidden">
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-symbol">◈</span>
+      <span class="logo-text">NovaSombra<span class="accent">Tech</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="historia.html">El Misterio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <button class="dark-toggle" id="darkToggle" onclick="toggleDark()">🌙 Modo Oscuro</button>
+    <div class="hamburger" onclick="toggleNav()">☰</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="particle" style="--x:10%;--y:20%;--d:4s"></div>
+      <div class="particle" style="--x:80%;--y:60%;--d:6s"></div>
+      <div class="particle" style="--x:50%;--y:80%;--d:3s"></div>
+      <div class="particle" style="--x:30%;--y:40%;--d:7s"></div>
+      <div class="particle" style="--x:70%;--y:15%;--d:5s"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag">▸ RESUCITADA · REINVENTADA · IMPARABLE</p>
+      <h1 class="hero-title">
+        Volvimos<br/>
+        <span class="glitch-small" data-text="Más Fuertes">Más Fuertes</span>
+      </h1>
+      <p class="hero-sub">
+        Nos borraron del mapa digital. Nos reinventamos en 72 horas.<br/>
+        Somos NovaSombra Tech — tecnología y diseño desde Santo Domingo para el mundo.
+      </p>
+      <div class="hero-btns">
+        <a href="servicios.html" class="btn-primary">Ver Servicios</a>
+        <a href="historia.html" class="btn-ghost">Leer El Misterio</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hex-grid">
+        <div class="hex"><span>UI/UX</span></div>
+        <div class="hex"><span>DEV</span></div>
+        <div class="hex"><span>SEO</span></div>
+        <div class="hex"><span>BRAND</span></div>
+        <div class="hex"><span>API</span></div>
+        <div class="hex"><span>AI</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-bar">
+    <div class="stat"><span class="stat-num" data-target="48">0</span><span>horas de resurrección</span></div>
+    <div class="stat"><span class="stat-num" data-target="127">0</span><span>clientes recuperados</span></div>
+    <div class="stat"><span class="stat-num" data-target="99">0</span><span>% uptime garantizado</span></div>
+    <div class="stat"><span class="stat-num" data-target="7">0</span><span>proyectos activos</span></div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <h2 class="section-title">¿Por qué <span class="accent">NovaSombra?</span></h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>Blindaje Digital</h3>
+        <p>Sistemas de backup y recuperación ante desastres. Lo que pasó, nunca volverá a pasar.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Velocidad Extrema</h3>
+        <p>Webs que cargan en menos de 2 segundos. Tu cliente no espera — ni tú deberías.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎨</div>
+        <h3>Diseño Único</h3>
+        <p>Identidades visuales que nadie más tiene. Tu marca debe ser inconfundible.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤖</div>
+        <h3>Integración con IA</h3>
+        <p>Automatización inteligente para que tu negocio trabaje incluso cuando duermes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <h2>¿Listo para ser <span class="accent">imborrable</span>?</h2>
+    <p>Obtén una cotización gratuita en menos de 24 horas.</p>
+    <a href="contacto.html" class="btn-primary">Cotiza Ahora →</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-symbol">◈</span> NovaSombra Tech
+        <p>Santo Domingo, República Dominicana</p>
+      </div>
+      <div class="footer-links">
+        <a href="historia.html">El Misterio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <p class="footer-copy">© 2025 NovaSombra Tech · Renacidos del código</p>
+    </div>
+    <!-- Easter Egg trigger oculto -->
+    <div id="easter-trigger" title="..."></div>
+  </footer>
+
+</div>
+
+<!-- CHATBOT -->
+<div id="chatbot-bubble" onclick="toggleChat()">💬</div>
+<div id="chatbot-window" class="hidden">
+  <div class="chat-header">
+    <span>◈ NOVA — Asistente</span>
+    <button onclick="toggleChat()">✕</button>
+  </div>
+  <div id="chat-messages">
+    <div class="chat-msg bot">¡Hola! Soy NOVA, tu guía en esta nueva era de NovaSombra Tech. ¿En qué te ayudo?</div>
+  </div>
+  <div class="chat-input-row">
+    <input id="chat-input" type="text" placeholder="Escribe algo..." onkeypress="chatEnter(event)"/>
+    <button onclick="sendChat()">▶</button>
+  </div>
+</div>
+
+<!-- EASTER EGG MODAL -->
+<div id="easter-modal" class="hidden">
+  <div class="easter-box">
+    <h2>🎉 ¡ENCONTRASTE EL SECRETO!</h2>
+    <p>Código de descuento exclusivo para valientes exploradores:</p>
+    <div class="easter-code">SOMBRA-RESURGE-2025</div>
+    <p style="font-size:0.85rem;opacity:0.7">Aplica un 20% de descuento en tu primer proyecto.</p>
+    <button onclick="closeEaster()">Cerrar</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

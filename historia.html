@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>El Misterio — NovaSombra Tech</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Bebas+Neue&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+<div id="main-site">
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-symbol">◈</span>
+      <span class="logo-text">NovaSombra<span class="accent">Tech</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html" class="active">El Misterio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <button class="dark-toggle" id="darkToggle" onclick="toggleDark()">🌙 Modo Oscuro</button>
+    <div class="hamburger" onclick="toggleNav()">☰</div>
+  </nav>
+
+  <!-- HERO HISTORIA -->
+  <section class="page-hero glitch-bg">
+    <div class="scanlines"></div>
+    <h1 class="glitch" data-text="EL MISTERIO">EL MISTERIO</h1>
+    <p>Lo que nadie quiere que sepas.</p>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="timeline-section">
+    <h2 class="section-title">La <span class="accent">Cronología</span> del Incidente</h2>
+
+    <div class="timeline">
+
+      <div class="tl-item left reveal">
+        <div class="tl-content">
+          <div class="tl-date">🕛 03:17 AM — Día 0</div>
+          <h3>Todo desaparece</h3>
+          <p>Sin advertencia. Sin rastro. El dominio novasombra.do dejó de resolver. Las redes sociales con 4,200 seguidores: borradas. El correo corporativo: silenciado. Como si alguien hubiera pulsado un interruptor cósmico.</p>
+          <div class="evidence-tag">📁 LOG-SISTEMA-0317.txt — <em>Archivo cifrado encontrado</em></div>
+        </div>
+      </div>
+
+      <div class="tl-item right reveal">
+        <div class="tl-content">
+          <div class="tl-date">🕗 07:45 AM — Día 0</div>
+          <h3>El USB Misterioso</h3>
+          <p>Un empleado encontró un USB negro sin marca sobre el escritorio del CEO. Contenía un único archivo: <code>MENSAJE.txt</code>. El texto decía: <em>"Tu negocio ha sido borrado de la existencia digital. Si quieres recuperarlo, deberás reinventarlo."</em></p>
+          <div class="evidence-tag">🔴 EVIDENCIA #001 — USB recuperado, en análisis forense</div>
+        </div>
+      </div>
+
+      <div class="tl-item left reveal">
+        <div class="tl-content">
+          <div class="tl-date">🕙 10:00 AM — Día 0</div>
+          <h3>Los Clientes Reportan</h3>
+          <p>Más de 80 clientes en 3 horas reportaron que al buscar "NovaSombra Tech" en Google, el resultado decía: <strong>"Este sitio puede dañar tu computadora"</strong>. Alguien había comprometido el DNS y marcado la IP como maliciosa.</p>
+          <div class="evidence-tag">📊 REPORTE DE GOOGLE SEARCH CONSOLE — Captura #14</div>
+        </div>
+      </div>
+
+      <div class="tl-item right reveal">
+        <div class="tl-content">
+          <div class="tl-date">🕒 15:30 PM — Día 1</div>
+          <h3>Decisión: Resucitar</h3>
+          <p>El equipo tomó la decisión más valiente: no reconstruir lo mismo. Reinventarlo. Nuevo stack tecnológico. Nueva identidad visual. Nuevas medidas de seguridad. La sombra que nos borró, nos hizo nacer de nuevo.</p>
+          <div class="evidence-tag">✅ ACTA DE DECISIÓN — Firmada por todos los socios</div>
+        </div>
+      </div>
+
+      <div class="tl-item left reveal">
+        <div class="tl-content">
+          <div class="tl-date">⚡ 48h después — Día 3</div>
+          <h3>NovaSombra Resucita</h3>
+          <p>En menos de 48 horas de trabajo continuo, el equipo lanzó la nueva plataforma con infraestructura redundante, backups automáticos cada hora y autenticación de dos factores en todos los accesos. Imparables.</p>
+          <div class="evidence-tag">🚀 NUEVO DOMINIO ACTIVO — CDN global, SSL verificado</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EVIDENCIAS -->
+  <section class="evidencias-section">
+    <h2 class="section-title">Pruebas del <span class="accent">Incidente</span></h2>
+    <div class="evidence-grid">
+      <div class="evidence-card">
+        <div class="ev-icon">💾</div>
+        <h4>USB Forense</h4>
+        <p>El USB fue analizado por un especialista en ciberseguridad. Contenía metadatos encriptados con hash SHA-256.</p>
+        <span class="ev-tag">EVIDENCIA #001</span>
+      </div>
+      <div class="evidence-card">
+        <div class="ev-icon">📡</div>
+        <h4>Logs de Servidor</h4>
+        <p>Los logs del servidor mostraron acceso desde 3 IPs distintas en Ámsterdam, Singapur y Ciudad de México.</p>
+        <span class="ev-tag">EVIDENCIA #002</span>
+      </div>
+      <div class="evidence-card">
+        <div class="ev-icon">📧</div>
+        <h4>Email Anónimo</h4>
+        <p>Un email desde una dirección desechable fue enviado 10 minutos antes del ataque con las palabras: "Es hora".</p>
+        <span class="ev-tag">EVIDENCIA #003</span>
+      </div>
+      <div class="evidence-card">
+        <div class="ev-icon">🔐</div>
+        <h4>Brecha de Contraseña</h4>
+        <p>La contraseña maestra del hosting fue cambiada por fuerza bruta. 14,000 intentos en 4 minutos.</p>
+        <span class="ev-tag">EVIDENCIA #004</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENSAJE FINAL -->
+  <section class="cta-section">
+    <h2>La sombra nos <span class="accent">fortaleció</span>.</h2>
+    <p>Hoy somos más seguros, más rápidos y más creativos que nunca.</p>
+    <a href="servicios.html" class="btn-primary">Conoce Nuestros Servicios →</a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-symbol">◈</span> NovaSombra Tech
+        <p>Santo Domingo, República Dominicana</p>
+      </div>
+      <div class="footer-links">
+        <a href="historia.html">El Misterio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <p class="footer-copy">© 2025 NovaSombra Tech · Renacidos del código</p>
+    </div>
+  </footer>
+
+</div>
+
+<div id="chatbot-bubble" onclick="toggleChat()">💬</div>
+<div id="chatbot-window" class="hidden">
+  <div class="chat-header">
+    <span>◈ NOVA — Asistente</span>
+    <button onclick="toggleChat()">✕</button>
+  </div>
+  <div id="chat-messages">
+    <div class="chat-msg bot">¡Hola! Soy NOVA. ¿Tienes preguntas sobre el incidente o nuestros servicios?</div>
+  </div>
+  <div class="chat-input-row">
+    <input id="chat-input" type="text" placeholder="Escribe algo..." onkeypress="chatEnter(event)"/>
+    <button onclick="sendChat()">▶</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

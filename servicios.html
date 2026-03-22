@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Servicios Reinventados — NovaSombra Tech</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Bebas+Neue&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+<div id="main-site">
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-symbol">◈</span>
+      <span class="logo-text">NovaSombra<span class="accent">Tech</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">El Misterio</a></li>
+      <li><a href="servicios.html" class="active">Servicios</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <button class="dark-toggle" id="darkToggle" onclick="toggleDark()">🌙 Modo Oscuro</button>
+    <div class="hamburger" onclick="toggleNav()">☰</div>
+  </nav>
+
+  <section class="page-hero">
+    <h1 class="glitch" data-text="SERVICIOS">SERVICIOS</h1>
+    <p>Reinventados. Blindados. Imparables.</p>
+  </section>
+
+  <!-- SERVICIOS GRID -->
+  <section class="services-section">
+    <h2 class="section-title">Nuestros <span class="accent">Servicios</span></h2>
+    <div class="services-grid">
+
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <div class="service-icon">🖥️</div>
+        <h3>Desarrollo Web</h3>
+        <p>Sitios y aplicaciones web de alto rendimiento con tecnologías modernas. React, Vue, Node.js, y más. Con infraestructura redundante para que nunca desaparezcan.</p>
+        <ul class="service-features">
+          <li>✓ Landing pages</li>
+          <li>✓ E-commerce</li>
+          <li>✓ Aplicaciones web</li>
+          <li>✓ APIs REST</li>
+        </ul>
+        <div class="service-price">Desde RD$ 15,000</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-num">02</div>
+        <div class="service-icon">🎨</div>
+        <h3>Diseño de Marca</h3>
+        <p>Identidades visuales únicas e inconfundibles. Logo, paleta de colores, tipografía y guía de marca completa para que nadie más se parezca a ti.</p>
+        <ul class="service-features">
+          <li>✓ Logotipo + variantes</li>
+          <li>✓ Manual de marca</li>
+          <li>✓ Papelería corporativa</li>
+          <li>✓ Assets digitales</li>
+        </ul>
+        <div class="service-price">Desde RD$ 8,000</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-num">03</div>
+        <div class="service-icon">📱</div>
+        <h3>Diseño UI/UX</h3>
+        <p>Interfaces digitales que los usuarios aman. Diseño centrado en la experiencia humana, con prototipos interactivos y pruebas de usabilidad.</p>
+        <ul class="service-features">
+          <li>✓ Wireframes y prototipos</li>
+          <li>✓ Diseño responsivo</li>
+          <li>✓ UX research</li>
+          <li>✓ Design systems</li>
+        </ul>
+        <div class="service-price">Desde RD$ 12,000</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-num">04</div>
+        <div class="service-icon">🔒</div>
+        <h3>Seguridad Digital</h3>
+        <p>Blindaje completo para que lo que nos pasó a nosotros nunca te pase a ti. Auditorías, backups automáticos y monitoreo 24/7.</p>
+        <ul class="service-features">
+          <li>✓ Auditoría de seguridad</li>
+          <li>✓ Backup automático</li>
+          <li>✓ SSL y DNS seguro</li>
+          <li>✓ Monitoreo continuo</li>
+        </ul>
+        <div class="service-price">Desde RD$ 5,000/mes</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-num">05</div>
+        <div class="service-icon">📈</div>
+        <h3>Marketing Digital</h3>
+        <p>Presencia digital blindada y estrategia de contenidos para que no solo te encuentren, sino que te recuerden.</p>
+        <ul class="service-features">
+          <li>✓ SEO técnico y On-page</li>
+          <li>✓ Redes sociales</li>
+          <li>✓ Google Ads</li>
+          <li>✓ Email marketing</li>
+        </ul>
+        <div class="service-price">Desde RD$ 7,000/mes</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-num">06</div>
+        <div class="service-icon">🤖</div>
+        <h3>Automatización con IA</h3>
+        <p>Integración de inteligencia artificial en tu negocio: chatbots, automatización de procesos y análisis predictivo.</p>
+        <ul class="service-features">
+          <li>✓ Chatbots inteligentes</li>
+          <li>✓ Automatización de flujos</li>
+          <li>✓ Análisis de datos</li>
+          <li>✓ Integración con APIs</li>
+        </ul>
+        <div class="service-price">Desde RD$ 20,000</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COTIZADOR -->
+  <section class="cotizador-section">
+    <h2 class="section-title">Cotizador <span class="accent">Rápido</span></h2>
+    <p class="section-sub">Obtén una estimación instantánea de tu proyecto</p>
+    <div class="cotizador-box">
+      <div class="cotizador-form">
+        <div class="form-group">
+          <label>¿Qué servicio necesitas?</label>
+          <select id="cot-servicio" onchange="calcularCotizacion()">
+            <option value="0">Selecciona un servicio...</option>
+            <option value="15000">Desarrollo Web (desde RD$15,000)</option>
+            <option value="8000">Diseño de Marca (desde RD$8,000)</option>
+            <option value="12000">Diseño UI/UX (desde RD$12,000)</option>
+            <option value="5000">Seguridad Digital (desde RD$5,000/mes)</option>
+            <option value="7000">Marketing Digital (desde RD$7,000/mes)</option>
+            <option value="20000">Automatización IA (desde RD$20,000)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>¿Cuántas páginas o pantallas?</label>
+          <input type="range" id="cot-paginas" min="1" max="20" value="5" oninput="calcularCotizacion(); document.getElementById('pag-val').textContent = this.value"/>
+          <span id="pag-val">5</span> páginas
+        </div>
+        <div class="form-group">
+          <label>¿Nivel de urgencia?</label>
+          <select id="cot-urgencia" onchange="calcularCotizacion()">
+            <option value="1">Normal (2-4 semanas)</option>
+            <option value="1.3">Urgente (1 semana) +30%</option>
+            <option value="1.6">Express (72 horas) +60%</option>
+          </select>
+        </div>
+        <div class="cotizacion-result" id="cot-result">
+          <span>Estimado:</span>
+          <strong id="cot-total">Selecciona un servicio</strong>
+        </div>
+        <a href="contacto.html" class="btn-primary" style="display:block;text-align:center;margin-top:1rem">Solicitar Cotización Formal →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2>¿Listo para tu proyecto <span class="accent">imborrable</span>?</h2>
+    <a href="contacto.html" class="btn-primary">Contáctanos →</a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-symbol">◈</span> NovaSombra Tech
+        <p>Santo Domingo, República Dominicana</p>
+      </div>
+      <div class="footer-links">
+        <a href="historia.html">El Misterio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <p class="footer-copy">© 2025 NovaSombra Tech · Renacidos del código</p>
+    </div>
+  </footer>
+</div>
+
+<div id="chatbot-bubble" onclick="toggleChat()">💬</div>
+<div id="chatbot-window" class="hidden">
+  <div class="chat-header">
+    <span>◈ NOVA — Asistente</span>
+    <button onclick="toggleChat()">✕</button>
+  </div>
+  <div id="chat-messages">
+    <div class="chat-msg bot">¡Hola! ¿Te interesa alguno de nuestros servicios? Puedo ayudarte a decidir.</div>
+  </div>
+  <div class="chat-input-row">
+    <input id="chat-input" type="text" placeholder="Escribe algo..." onkeypress="chatEnter(event)"/>
+    <button onclick="sendChat()">▶</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
